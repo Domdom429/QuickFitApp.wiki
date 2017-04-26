@@ -59,4 +59,21 @@ These contain the login page, the main menu page , the register page and the pro
 
 ![loginPage](https://cloud.githubusercontent.com/assets/14885586/25435180/1e0db890-2a87-11e7-89c8-2dbe6a5156ed.png)
 
+This is the first page the user sees when when he opens the application and since he dosent have a valid account at the moment he will need to create a new user. When the user has a valid account to be used he will be able to login into the application.
+
+![Register](https://cloud.githubusercontent.com/assets/14885586/25435182/1e2e4df8-2a87-11e7-85db-8355846810ad.png)
+
+This is the the window that pops up when the user presses register and is taken to the register form because they dont have a valid account. They are asked to enter a username , password , name and surname which is then stored into a database.
+
+![MainWindow](https://cloud.githubusercontent.com/assets/14885586/25435181/1e2cda36-2a87-11e7-9eb3-25f272a7774b.png)
+
+This is the main window you are taken to after the login phase has been completed. This page is the macro calculator where the user can find out his macros if he is bulking ( gaining weight) or cutting (loosing weight).
+He inputs his current weight and selects to cut or to bulk and the application calculates the calories accordingly and displays to the user.
+The user then has three options either to save the information to their profile withing the database, to visit their personal profile page or to log out of the application.
+
+![Profile](https://cloud.githubusercontent.com/assets/14885586/25435183/1e30477a-2a87-11e7-9bb5-48c0425efcce.png)
+
+This is the personal profile page of the user. If you have saved the macros from the main window they will show up in your profile page for you to see and you can access the goal section where you can update your weight ins and the application will tell you how much you have lost or gained.
+
+
      
