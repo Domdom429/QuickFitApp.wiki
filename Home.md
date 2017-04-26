@@ -57,4 +57,6 @@ These contain the login page, the main menu page , the register page and the pro
      
 # Login Page
 
+![loginPage](https://cloud.githubusercontent.com/assets/14885586/25435180/1e0db890-2a87-11e7-89c8-2dbe6a5156ed.png)
+
      
