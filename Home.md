@@ -55,5 +55,6 @@ ALTER TABLE foods ADD CONSTRAINT foods_fk0 FOREIGN KEY (id) REFERENCES users(id)
 # This application utilizes Java heavily and uses four window forms of java to function.     
 These contain the login page, the main menu page , the register page and the profile page.     
      
-     
+# Login Page
+
      
